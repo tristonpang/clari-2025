@@ -10,7 +10,7 @@ import random
 # Page configuration
 st.set_page_config(
     page_title="Birthday Countdown ❤️",
-    page_icon="�",
+    page_icon="🎄",
     layout="wide",
 )
 
@@ -144,7 +144,7 @@ def create_calendar_button(date_info, message):
 def main():
     # Main title
     st.markdown(
-        '<h1 class="main-header">� Birthday Countdown for My Beautiful Wife �</h1>',
+        "<h1 class=\"main-header\">🎄 Clari's Birthday Month Advent Calendar 🎂</h1>",
         unsafe_allow_html=True,
     )
     
@@ -152,7 +152,7 @@ def main():
     st.markdown(
         """
         <div style="text-align: center; font-size: 1.2rem; color: #6c757d; margin-bottom: 2rem; font-style: italic;">
-        ✨ A special month-long countdown to your birthday on December 5th! Starting from November 5th, click on the buttons to reveal your love messages as we count down the days to your special day. ✨
+        ✨ To my special little squishy - Lots of love, Tris ✨
         </div>
         """,
         unsafe_allow_html=True
@@ -281,8 +281,8 @@ def main():
     st.markdown(
         """
         <div style='text-align: center; color: #d63384; font-size: 1.1rem; font-style: italic; margin-top: 2rem;'>
-            Made with endless love for the most amazing woman in the world ❤️<br>
-            � Happy Birthday December 5th, 2025! �
+            Made with endless love for my love, joy and blessing ❤️😊💫<br>
+            🎉 Happy birthday honey! 🎉
         </div>
         """,
         unsafe_allow_html=True

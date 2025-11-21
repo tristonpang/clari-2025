@@ -98,14 +98,32 @@ BIRTHDAY_MESSAGES = {
         "November",
     ): "For your gift this week, you get to redeem: A candlelight dinner date cooked by me hehe 🍽️❤️",
     # Week 3 - Nov 19 & 22
-    (19, "November"): "No peeking!",
-    (22, "November"): "No peeking!",
+    (
+        19,
+        "November",
+    ): "Hi hun, I know its been a rough couple of weeks as we are overwhelmed with work and stressing about korea. I just wanted to say that you are such a strong and persevering person, and I admire your resilience and determination. Thank you for the times where you remain strong even when im weak, when you have to cover for me when i am tired or sick. I promise you that I will always do my best and continue improving so that i can lessen your mental burdens. I may not like to cook, but I do want to learn and practice more and make it a habit to cook for you because i love you v v much and i want you to be able to take some time off to relax. Anyway, you might be reading this while we are on the way to korea or alread in korea (cos im late this week sorry heh). Cant wait to enjoy some fun and adventuring with you. Love you very much my lil bean.",
+    (
+        22,
+        "November",
+    ): "Your gift for this week is: shall we make a gingerbread house together hehehe",
     # Week 4 - Nov 26 & 29
-    (26, "November"): "No peeking!",
-    (29, "November"): "No peeking!",
+    (
+        26,
+        "November",
+    ): "Hey hun, for this note, i wanted to do a little bit of reminiscing, and remind you of how i felt when i first starting falling for you. I remember vividly when i started catching feelings for you, the butterflies in my stomach, the nervousness when you asked me whats up hahaha. The more time i spent with you, the more i realised who you were - kind, thoughtful, caring, always putting others before yourself. You were always very gentle and warm with me, and i knew then that i couldnt not do anything for you were special. So sorry, even if you didnt ask me what was up on 20 april i would have still very much let you know that i had feelings for you after exams and kulim for you hehehe. What a wonderful joy it is that i get to have you as my wife. I really dont deserve you, and sometimes the mistakes i make really show that, but yknow God has shown me much grace and mercy that i throw that whole deserving logic out the window. I love you so very much, and i will continue to love you and cherish you each and every day. Love you silly.",
+    (
+        29,
+        "November",
+    ): "A BANOFFEE PIE for you (this time without any whipped cream ok) (when im back in SG) LOVE YOU",
     # Final Week - Dec 2 & 5
-    (2, "December"): "No peeking!",
-    (5, "December"): "No peeking!",
+    (
+        2,
+        "December",
+    ): "Birthday week!!! Do you think we'll be able to find an advent calendar here in korea? Im going to make it my objective to find a nice one for you (if i havent already revealed that im looking for one tadaa yes im looking for one). I want to do more things with you, spend more time with you, and properly make time for you hun. Starting this month, im gonna make sure that each week from now onwards will have AT LEAST one date night or special time reserved just for you and me. Lets find ways to have more fun together, to rest together, and to just enjoy each other. Im sure we can do this without much money (i know the joint therapy is gonna be ex, but we are gonna be ok :) ). Looking forward to your birthday week honey, love you so very very much.",
+    (
+        5,
+        "December",
+    ): "Happy birthday honey!!! You are the bestest wife, the bestest friend, my love, joy and blessing, and i am so very very grateful and happy that you are my wife and that you are in my wife. I know youve been stressing about your birthday and have been feeling down, but i hope today will be a nice special day for you, where you get to do all the nice things that you wanna do! You are the greatest thing to ever happen to me in my life (aside from receiving the Lord), and i want you to be joyful always. I thank God for your life thus far, and i know that come what may, His faithfulness will continue as you embark on new, weirder, more novel adventures. Rooting for you always my lil bean, love you always, in His name. \n\nYour gift for today is: we are gonna book you an appointment at Studio HHFZ for you to make a nice modern cheongsam top ok (this is the last expensive thing DONT WORRY WE ARE OK LOVE YOU)",
 }
 # Initialize session state for opened days
 if "opened_days" not in st.session_state:
